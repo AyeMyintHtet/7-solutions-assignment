@@ -6,7 +6,7 @@
   "scripts": {
     "dev": "concurrently --kill-others --names web,api \"npm run dev:web\" \"npm run dev:api\"",
     "dev:web": "vite",
-    "dev:api": "npm --prefix api run dev",
+    "dev:api": "npm --prefix backend run dev",
     "build": "tsc --noEmit && vite build"
   },
   "devDependencies": {

@@ -6,7 +6,7 @@ Use Node.js 24 or later and run these commands from the repository root:
 
 ```sh
 npm ci
-npm ci --prefix api
+npm ci --prefix backend
 npm run dev
 ```
 
@@ -23,7 +23,7 @@ Open the local URL printed by Vite. Select an item to move it to Fruit or Vegeta
 The API uses Express and TypeScript modules. With Node.js 24 or later, run these commands from the repository root:
 
 ```sh
-cd api
+cd backend
 npm ci
 npm start
 ```
@@ -32,4 +32,11 @@ Open `http://localhost:3000/departments` to see the JSON response. Each departme
 
 The API requests only the fields it uses from DummyJSON and summarizes all users in one pass.
 
-Run `npm test` and `npm run typecheck` from the `api` directory.
+Run `npm test` and `npm run typecheck` from the `backend` directory.
+
+## Deploy on Vercel
+
+- [Live todo app](https://7-solutions-assignment-web.vercel.app)
+- [Live department API](https://7-solutions-assignment-api.vercel.app/departments)
+
+Create two Vercel projects from this repository. Use the repository root with the **Vite** preset for the todo app and `backend` with the **Express** preset for the API. The deployed API responds at `/departments` on its own URL.
